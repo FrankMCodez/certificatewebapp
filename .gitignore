@@ -1,0 +1,32 @@
+# Visual Studio temporary files
+.vs/
+
+# Build output
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# NuGet packages folder
+packages/
+
+# User-specific files
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache/index files
+*.vsidx
+*.cache
+*.dbmdl
+
+# Logs
+*.log
+
+# Test results
+TestResults/
+
+# VS Code settings, optional
+.vscode/
